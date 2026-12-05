@@ -205,17 +205,7 @@ The notebook parses the text records, writes `data.json`, and prints the usernam
 
 🔗 **Repository:** [github.com/Sankethks27/Coders-of-Bangalore](https://github.com/Sankethks27/Coders-of-Bangalore)
 
-## 📄 License
-
-No license file is currently included in this repository. If you intend others to reuse or contribute to the project, consider adding an appropriate open-source license.
-
 ---
-
-<div align="center">
-
-**If you find this project useful, consider giving it a ⭐ on GitHub!**
-
-</div>
 
 ## 📧 **Contact**
 
